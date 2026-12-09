@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="GameRules" format=3 uid="uid://ld76u65o7085"]
+
+[ext_resource type="Script" uid="uid://h0yog3tr2dt0" path="res://data/game_rules.gd" id="1_u45a7"]
+[ext_resource type="Resource" uid="uid://4n1s6q6w66yi" path="res://data/species/sparkit.tres" id="2_ibntu"]
+
+[resource]
+script = ExtResource("1_u45a7")
+starter = ExtResource("2_ibntu")
+metadata/_custom_type_script = "uid://h0yog3tr2dt0"

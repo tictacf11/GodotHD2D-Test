@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://dux4ndv62lr1h"]
+
+[ext_resource type="Script" uid="uid://dadnv3qawasda" path="res://data/species.gd" id="1_n0fjk"]
+[ext_resource type="Texture2D" uid="uid://bitn253vcyfrc" path="res://art/creatures/sootrat.png" id="2_n0fjk"]
+
+[resource]
+script = ExtResource("1_n0fjk")
+id = "sootrat"
+display_name = "Sootrat"
+sprite = ExtResource("2_n0fjk")
+base_hp = 30
+hp_bonus_by_level = 5
+xp_by_level_multiplier = 8
+metadata/_custom_type_script = "uid://dadnv3qawasda"

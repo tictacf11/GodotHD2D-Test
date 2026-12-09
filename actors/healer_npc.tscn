@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c4s1stwkhejap"]
+
+[ext_resource type="Script" uid="uid://cg7a3x00oah7f" path="res://actors/healer_npc.gd" id="1_t60u7"]
+[ext_resource type="SpriteFrames" uid="uid://8m33rnasiuog" path="res://actors/healer_frames.tres" id="2_oonwq"]
+[ext_resource type="SpriteFrames" uid="uid://csn0hg4p3jhv1" path="res://actors/player_frames.tres" id="2_t60u7"]
+[ext_resource type="Texture2D" uid="uid://tlveqmiuy13o" path="res://actors/shadow.tres" id="3_oonwq"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5r7e2"]
+radius = 0.3
+height = 1.4
+
+[node name="Healer" type="CharacterBody3D" unique_id=820121868]
+script = ExtResource("1_t60u7")
+after_heal_dialogue = ["Here you go!", "Come back whenever you need"]
+dialogue = ["Poor little creatures...", "Let me healp you with that"]
+frames = ExtResource("2_oonwq")
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=1078744654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("CapsuleShape3D_5r7e2")
+
+[node name="Model" type="AnimatedSprite3D" parent="." unique_id=1399133034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+layers = 2
+cast_shadow = 0
+pixel_size = 0.0625
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+sprite_frames = ExtResource("2_t60u7")
+animation = &"down"
+frame = 1
+
+[node name="Shadow" type="Decal" parent="." unique_id=1086712215]
+size = Vector3(0.9, 1, 0.9)
+texture_albedo = ExtResource("3_oonwq")
+cull_mask = 1048573

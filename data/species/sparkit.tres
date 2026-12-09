@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://4n1s6q6w66yi"]
+
+[ext_resource type="Script" uid="uid://dadnv3qawasda" path="res://data/species.gd" id="1_yo1jf"]
+[ext_resource type="Texture2D" uid="uid://b60lw5dunmicm" path="res://art/creatures/sparkit.png" id="2_epw15"]
+
+[resource]
+script = ExtResource("1_yo1jf")
+id = "sparkit"
+display_name = "Sparkit"
+sprite = ExtResource("2_epw15")
+metadata/_custom_type_script = "uid://dadnv3qawasda"

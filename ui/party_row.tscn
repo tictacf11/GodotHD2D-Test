@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dsacmdtrwoniv"]
+
+[ext_resource type="Script" uid="uid://b8robvysq2pk" path="res://ui/party_row.gd" id="1_q3pmj"]
+
+[node name="PartyRow" type="HBoxContainer" unique_id=1300507542]
+theme_override_constants/separation = 16
+script = ExtResource("1_q3pmj")
+metadata/_custom_type_script = "uid://b8robvysq2pk"
+
+[node name="Icon" type="TextureRect" parent="." unique_id=1866448073]
+texture_filter = 1
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Info" type="Label" parent="." unique_id=1161899320]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+vertical_alignment = 1
+
+[node name="HpBar" type="ProgressBar" parent="." unique_id=227998104]
+custom_minimum_size = Vector2(160, 20)
+layout_mode = 2
+size_flags_vertical = 4
+show_percentage = false

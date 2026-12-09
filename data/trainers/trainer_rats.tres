@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="TrainerDefinition" format=3 uid="uid://v56i32tj0xev"]
+
+[ext_resource type="Script" uid="uid://d3ofxqbyrvkdb" path="res://data/trainer_def.gd" id="1_03xvl"]
+[ext_resource type="Script" uid="uid://dadnv3qawasda" path="res://data/species.gd" id="2_c5ynx"]
+[ext_resource type="Resource" uid="uid://dux4ndv62lr1h" path="res://data/species/sootrat.tres" id="3_c5ynx"]
+
+[resource]
+script = ExtResource("1_03xvl")
+id = "trainer_rats"
+display_name = "Alfredo"
+team_species = Array[ExtResource("2_c5ynx")]([ExtResource("3_c5ynx"), ExtResource("3_c5ynx"), ExtResource("3_c5ynx")])
+team_species_levels = Array[int]([3, 3, 5])
+challange_dialogue = PackedStringArray("You!!", "You\'re underestimating rats!")
+win_dialogue = PackedStringArray("My rats will rule the world!")
+lost_dialogue = PackedStringArray("No...")
+metadata/_custom_type_script = "uid://d3ofxqbyrvkdb"

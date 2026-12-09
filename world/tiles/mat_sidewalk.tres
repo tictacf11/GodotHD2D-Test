@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://desnrbe0rswx1"]
+
+[ext_resource type="Texture2D" uid="uid://6prselvyn0e1" path="res://art/tiles/sidewalk.png" id="1_62l2d"]
+
+[resource]
+albedo_texture = ExtResource("1_62l2d")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 2

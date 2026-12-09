@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://coymrkx8gv5hg"]
+
+[ext_resource type="Script" uid="uid://dadnv3qawasda" path="res://data/species.gd" id="1_f0m55"]
+[ext_resource type="Texture2D" uid="uid://ewg4q1nyltaa" path="res://art/creatures/neonmoth.png" id="2_f0m55"]
+
+[resource]
+script = ExtResource("1_f0m55")
+id = "neonmoth"
+display_name = "Neonmoth"
+sprite = ExtResource("2_f0m55")
+base_hp = 15
+xp_by_level_multiplier = 5
+metadata/_custom_type_script = "uid://dadnv3qawasda"

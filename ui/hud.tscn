@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://d2hghepwidlht"]
+
+[ext_resource type="Script" uid="uid://diq14gmgdg7lf" path="res://ui/virtual_joystick.gd" id="1_rbyyf"]
+[ext_resource type="Script" uid="uid://br7122dk8q55f" path="res://ui/party_menu.gd" id="2_276te"]
+
+[sub_resource type="Gradient" id="Gradient_m48xj"]
+colors = PackedColorArray(1, 1, 1, 0.6, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5r7e2"]
+gradient = SubResource("Gradient_m48xj")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_276te"]
+gradient = SubResource("Gradient_m48xj")
+width = 90
+height = 90
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="Hud" type="CanvasLayer" unique_id=350485297]
+
+[node name="Joystick" type="Control" parent="." unique_id=1712111757]
+layout_mode = 3
+anchor_right = 0.5
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1_rbyyf")
+
+[node name="Interact" type="Control" parent="." unique_id=756324060]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="E" type="TouchScreenButton" parent="Interact" unique_id=1372040734]
+position = Vector2(-150, -150)
+texture_normal = SubResource("GradientTexture2D_5r7e2")
+action = "interact"
+
+[node name="Label" type="Label" parent="Interact/E" unique_id=1441863295]
+offset_right = 128.0
+offset_bottom = 128.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu" type="Control" parent="." unique_id=1333376790]
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+mouse_filter = 2
+
+[node name="Menu" type="TouchScreenButton" parent="Menu" unique_id=1039202476]
+position = Vector2(-110, 20)
+texture_normal = SubResource("GradientTexture2D_276te")
+action = "menu"
+
+[node name="Label" type="Label" parent="Menu/Menu" unique_id=602772450]
+offset_right = 90.0
+offset_bottom = 90.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+text = "Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Center" type="CenterContainer" parent="." unique_id=704894678]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PartyMenu" type="PanelContainer" parent="Center" unique_id=918192585]
+layout_mode = 2
+script = ExtResource("2_276te")
+
+[node name="MarginContainer" type="MarginContainer" parent="Center/PartyMenu" unique_id=1356878074]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="List" type="VBoxContainer" parent="Center/PartyMenu/MarginContainer" unique_id=786756284]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12

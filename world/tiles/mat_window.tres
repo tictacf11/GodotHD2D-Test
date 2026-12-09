@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cpragtalwuf2k"]
+
+[ext_resource type="Texture2D" uid="uid://cia35633d0jgy" path="res://art/tiles/window.png" id="1_8dk3q"]
+
+[resource]
+albedo_texture = ExtResource("1_8dk3q")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 2

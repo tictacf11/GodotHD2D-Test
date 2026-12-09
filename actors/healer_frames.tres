@@ -1,0 +1,32 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://8m33rnasiuog"]
+
+[ext_resource type="Texture2D" uid="uid://cv46ghq3rhrqk" path="res://art/characters/npc_nurse.png" id="1_aqnej"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mobcx"]
+atlas = ExtResource("1_aqnej")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hi0bq"]
+atlas = ExtResource("1_aqnej")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vm3ud"]
+atlas = ExtResource("1_aqnej")
+region = Rect2(32, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mobcx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hi0bq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vm3ud")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}]

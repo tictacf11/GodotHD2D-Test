@@ -1,0 +1,32 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cmtk6pjso8m5j"]
+
+[ext_resource type="Texture2D" uid="uid://c5r86tvpct0le" path="res://art/characters/npc_talker.png" id="1_8kwyi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hm7oq"]
+atlas = ExtResource("1_8kwyi")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_friq1"]
+atlas = ExtResource("1_8kwyi")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uuflv"]
+atlas = ExtResource("1_8kwyi")
+region = Rect2(32, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hm7oq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_friq1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uuflv")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}]

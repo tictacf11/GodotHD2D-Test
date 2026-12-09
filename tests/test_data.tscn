@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://q4dgawpnt3nx"]
+
+[ext_resource type="Script" uid="uid://cbeunrw0s4wyc" path="res://tests/test_data.gd" id="1_t5p62"]
+[ext_resource type="Resource" uid="uid://cefdtdnthivyx" path="res://data/encounters/park.tres" id="2_pqtyj"]
+
+[node name="Node" type="Node" unique_id=812251461]
+script = ExtResource("1_t5p62")
+encounterTable = ExtResource("2_pqtyj")

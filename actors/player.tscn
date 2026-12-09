@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bwogqvgkx4xd"]
+
+[ext_resource type="Script" uid="uid://cyxjdpxrt63ir" path="res://actors/player.gd" id="1_1yqc4"]
+[ext_resource type="SpriteFrames" uid="uid://csn0hg4p3jhv1" path="res://actors/player_frames.tres" id="1_mvpqy"]
+[ext_resource type="Texture2D" uid="uid://tlveqmiuy13o" path="res://actors/shadow.tres" id="2_1yqc4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5r7e2"]
+radius = 0.3
+height = 1.4
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_8ikbn"]
+
+[node name="Player" type="CharacterBody3D" unique_id=820121868]
+script = ExtResource("1_1yqc4")
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=1078744654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("CapsuleShape3D_5r7e2")
+
+[node name="Model" type="AnimatedSprite3D" parent="." unique_id=1399133034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+layers = 2
+cast_shadow = 0
+pixel_size = 0.0625
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+sprite_frames = ExtResource("1_mvpqy")
+animation = &"down"
+frame = 1
+
+[node name="Shadow" type="Decal" parent="." unique_id=1086712215]
+size = Vector3(0.9, 1, 0.9)
+texture_albedo = ExtResource("2_1yqc4")
+cull_mask = 1048573
+
+[node name="InteractZone" type="Area3D" parent="." unique_id=537304182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0.8)
+
+[node name="ZoneCollider" type="CollisionShape3D" parent="InteractZone" unique_id=465726460]
+shape = SubResource("SphereShape3D_8ikbn")

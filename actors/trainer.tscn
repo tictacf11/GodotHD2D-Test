@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b2njq8h7miiwp"]
+
+[ext_resource type="PackedScene" uid="uid://loaukh3lqn07" path="res://actors/npc.tscn" id="1_ya36a"]
+[ext_resource type="Script" uid="uid://c20i7bhkvuhr3" path="res://actors/trainer.gd" id="2_e1bkf"]
+
+[node name="Trainer" unique_id=820121868 instance=ExtResource("1_ya36a")]
+script = ExtResource("2_e1bkf")
+data = null
+facing = Vector2(0, 1)
+sight_range = 5.0
+
+[node name="Sight" type="RayCast3D" parent="." index="3" unique_id=1990130901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+
+[node name="Alert" type="Label3D" parent="." index="4" unique_id=160621755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+visible = false
+billboard = 1
+no_depth_test = true
+text = "!"
+font_size = 64

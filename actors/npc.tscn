@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://loaukh3lqn07"]
+
+[ext_resource type="Script" uid="uid://d14ea63yhrrhn" path="res://actors/npc.gd" id="1_yjbk2"]
+[ext_resource type="SpriteFrames" uid="uid://cmtk6pjso8m5j" path="res://actors/npc_frames.tres" id="2_0b5f4"]
+[ext_resource type="SpriteFrames" uid="uid://csn0hg4p3jhv1" path="res://actors/player_frames.tres" id="2_mmwbd"]
+[ext_resource type="Texture2D" uid="uid://tlveqmiuy13o" path="res://actors/shadow.tres" id="3_0b5f4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5r7e2"]
+radius = 0.3
+height = 1.4
+
+[node name="Npc" type="CharacterBody3D" unique_id=820121868]
+script = ExtResource("1_yjbk2")
+frames = ExtResource("2_0b5f4")
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=1078744654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("CapsuleShape3D_5r7e2")
+
+[node name="Model" type="AnimatedSprite3D" parent="." unique_id=1399133034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+layers = 2
+cast_shadow = 0
+pixel_size = 0.0625
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+sprite_frames = ExtResource("2_mmwbd")
+animation = &"down"
+frame = 1
+
+[node name="Shadow" type="Decal" parent="." unique_id=1086712215]
+size = Vector3(0.9, 1, 0.9)
+texture_albedo = ExtResource("3_0b5f4")
+cull_mask = 1048573

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dgbkcmgot4vxo"]
+
+[ext_resource type="Texture2D" uid="uid://dmt81l8rkpyyq" path="res://art/tiles/road.png" id="1_cf01f"]
+
+[resource]
+albedo_texture = ExtResource("1_cf01f")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 2
