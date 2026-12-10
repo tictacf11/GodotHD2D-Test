@@ -20,7 +20,6 @@ shape = SubResource("CapsuleShape3D_5r7e2")
 [node name="Model" type="AnimatedSprite3D" parent="." unique_id=1399133034]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
 layers = 2
-cast_shadow = 0
 pixel_size = 0.0625
 billboard = 2
 shaded = true
@@ -31,6 +30,6 @@ animation = &"down"
 frame = 1
 
 [node name="Shadow" type="Decal" parent="." unique_id=1086712215]
-size = Vector3(0.9, 1, 0.9)
+size = Vector3(0.6, 1, 0.6)
 texture_albedo = ExtResource("3_0b5f4")
 cull_mask = 1048573
