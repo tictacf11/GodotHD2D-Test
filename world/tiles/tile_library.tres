@@ -1,11 +1,11 @@
 [gd_resource type="MeshLibrary" format=3 uid="uid://cw72xrpcp2xbx"]
 
-[ext_resource type="Material" uid="uid://cryn8uhnn0vbe" path="res://world/tiles/mat_grass.tres" id="1_jj0jt"]
-[ext_resource type="Material" uid="uid://dgbkcmgot4vxo" path="res://world/tiles/mat_road.tres" id="2_indvp"]
-[ext_resource type="Material" uid="uid://clbebilayajlu" path="res://world/tiles/mat_roof.tres" id="3_1ahgn"]
-[ext_resource type="Material" uid="uid://desnrbe0rswx1" path="res://world/tiles/mat_sidewalk.tres" id="4_up0kd"]
-[ext_resource type="Material" uid="uid://ci6hiuh1hu87a" path="res://world/tiles/mat_wall.tres" id="5_8d031"]
-[ext_resource type="Material" uid="uid://cpragtalwuf2k" path="res://world/tiles/mat_window.tres" id="6_x4w58"]
+[ext_resource type="Material" uid="uid://cryn8uhnn0vbe" path="res://materials/mat_grass.tres" id="1_jj0jt"]
+[ext_resource type="Material" uid="uid://dgbkcmgot4vxo" path="res://materials/mat_road.tres" id="2_indvp"]
+[ext_resource type="Material" uid="uid://clbebilayajlu" path="res://materials/mat_roof.tres" id="3_1ahgn"]
+[ext_resource type="Material" uid="uid://desnrbe0rswx1" path="res://materials/mat_sidewalk.tres" id="4_up0kd"]
+[ext_resource type="Material" uid="uid://ci6hiuh1hu87a" path="res://materials/mat_wall.tres" id="5_8d031"]
+[ext_resource type="Material" uid="uid://cpragtalwuf2k" path="res://materials/mat_window.tres" id="6_x4w58"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_ukq2s"]
 material = ExtResource("1_jj0jt")

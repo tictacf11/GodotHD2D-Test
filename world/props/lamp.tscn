@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dx616e21m3lw8"]
+
+[ext_resource type="Material" uid="uid://jh5yv3oo3mkv" path="res://materials/mat_iron.tres" id="1_xwtnr"]
+[ext_resource type="Material" uid="uid://ddbxl40eby3b" path="res://materials/mat_lamp.tres" id="2_qro8p"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5r7e2"]
+material = ExtResource("1_xwtnr")
+top_radius = 0.14
+bottom_radius = 0.14
+height = 0.25
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_y261y"]
+material = ExtResource("1_xwtnr")
+top_radius = 0.05
+bottom_radius = 0.05
+height = 2.3
+radial_segments = 8
+
+[sub_resource type="BoxMesh" id="BoxMesh_8ikbn"]
+material = ExtResource("2_qro8p")
+size = Vector3(0.28, 0.36, 0.28)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xwtnr"]
+material = ExtResource("1_xwtnr")
+size = Vector3(0.38, 0.06, 0.28)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_38qvx"]
+radius = 0.14
+
+[node name="LampPool" type="StaticBody3D" unique_id=558410255]
+
+[node name="Base" type="MeshInstance3D" parent="." unique_id=1637832159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.125, 0)
+mesh = SubResource("CylinderMesh_5r7e2")
+
+[node name="Pool" type="MeshInstance3D" parent="." unique_id=517912884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+mesh = SubResource("CylinderMesh_y261y")
+
+[node name="Lamp" type="MeshInstance3D" parent="." unique_id=639683056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.73, 0)
+mesh = SubResource("BoxMesh_8ikbn")
+
+[node name="Cap" type="MeshInstance3D" parent="." unique_id=1082220536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.94, 0)
+mesh = SubResource("BoxMesh_xwtnr")
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=1600763000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CylinderShape3D_38qvx")

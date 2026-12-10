@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bkx12n43symsy"]
+
+[ext_resource type="Texture2D" uid="uid://6prselvyn0e1" path="res://art/tiles/sidewalk.png" id="1_rremp"]
+
+[resource]
+albedo_color = Color(0.8509804, 0.8, 0.72156864, 1)
+albedo_texture = ExtResource("1_rremp")
+uv1_triplanar = true
+uv1_world_triplanar = true
+texture_filter = 2

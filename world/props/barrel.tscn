@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://p22cahi2vsfs"]
+
+[ext_resource type="Material" uid="uid://defnqqvstlrhw" path="res://materials/mat_wood.tres" id="1_cftgj"]
+[ext_resource type="Material" uid="uid://jh5yv3oo3mkv" path="res://materials/mat_iron.tres" id="2_x6d8p"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5r7e2"]
+material = ExtResource("1_cftgj")
+top_radius = 0.3
+bottom_radius = 0.3
+height = 0.8
+radial_segments = 12
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8ikbn"]
+material = ExtResource("2_x6d8p")
+top_radius = 0.31
+bottom_radius = 0.31
+height = 0.06
+radial_segments = 12
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_m48xj"]
+height = 0.8
+radius = 0.3
+
+[node name="Barrel" type="StaticBody3D" unique_id=1558651669]
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=1711186982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+mesh = SubResource("CylinderMesh_5r7e2")
+
+[node name="BottomHoop" type="MeshInstance3D" parent="." unique_id=1959645522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("CylinderMesh_8ikbn")
+
+[node name="TopHoop" type="MeshInstance3D" parent="." unique_id=1759362587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+mesh = SubResource("CylinderMesh_8ikbn")
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=512659415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+shape = SubResource("CylinderShape3D_m48xj")
