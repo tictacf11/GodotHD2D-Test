@@ -12,6 +12,14 @@
 [ext_resource type="PackedScene" uid="uid://b2njq8h7miiwp" path="res://actors/trainer.tscn" id="10_104rm"]
 [ext_resource type="Resource" uid="uid://v56i32tj0xev" path="res://data/trainers/trainer_rats.tres" id="11_h05tq"]
 [ext_resource type="SpriteFrames" uid="uid://c1hvm7wnbtblq" path="res://actors/trainer_frames.tres" id="12_s557k"]
+[ext_resource type="Shader" uid="uid://bi1wwwenemngj" path="res://fx/vignette.gdshader" id="13_h05tq"]
+
+[sub_resource type="Gradient" id="Gradient_h05tq"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.03137255, 0.03137255, 0.07058824, 1, 0.5294118, 0.49019608, 0.4509804, 1, 1, 0.9490196, 0.81960785, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_h05tq"]
+gradient = SubResource("Gradient_h05tq")
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_m48xj"]
 
@@ -21,10 +29,22 @@ sky_material = SubResource("ProceduralSkyMaterial_m48xj")
 [sub_resource type="Environment" id="Environment_5r7e2"]
 background_mode = 2
 sky = SubResource("Sky_8ikbn")
-ambient_light_source = 3
-tonemap_mode = 2
+ambient_light_source = 2
+ambient_light_color = Color(0.54901963, 0.6, 0.7490196, 1)
+ambient_light_energy = 0.7
+tonemap_mode = 4
+tonemap_exposure = 1.1
 glow_enabled = true
+glow_intensity = 0.6
+glow_bloom = 0.05
+glow_hdr_threshold = 0.85
 fog_enabled = true
+fog_light_color = Color(0.78039217, 0.7019608, 0.5803922, 1)
+fog_density = 0.005
+adjustment_enabled = true
+adjustment_contrast = 1.1
+adjustment_saturation = 1.15
+adjustment_color_correction = SubResource("GradientTexture1D_h05tq")
 
 [sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_5r7e2"]
 dof_blur_far_enabled = true
@@ -36,6 +56,13 @@ dof_blur_near_transition = 5.0
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5r7e2"]
 size = Vector3(8, 2, 8)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8ikbn"]
+shader = ExtResource("13_h05tq")
+shader_parameter/tint = Color(0.1, 0.05, 0.02, 1)
+shader_parameter/strength = 0.50000002375
+shader_parameter/raduis = 0.50000002375
+shader_parameter/softness = 0.6000000285
 
 [node name="CityBlock" type="Node3D" unique_id=594231958]
 script = ExtResource("1_w6n1w")
@@ -52,7 +79,9 @@ metadata/_editor_floor_ = Vector3(0, 2, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.5, 1, 15.5)
 
 [node name="Sun" type="DirectionalLight3D" parent="." unique_id=1353335774]
-transform = Transform3D(0.81915206, 0.43938506, -0.36868784, 0, 0.64278764, 0.76604444, 0.57357645, -0.62750685, 0.5265408, 0, 0, 0)
+transform = Transform3D(0.81915206, 0.32898995, -0.46984634, 0, 0.81915206, 0.57357645, 0.57357645, -0.46984634, 0.6710101, 0, 0, 0)
+light_color = Color(1, 0.8901961, 0.7411765, 1)
+light_energy = 1.3
 shadow_enabled = true
 directional_shadow_max_distance = 30.0
 
@@ -103,3 +132,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.5, 1, 13.5)
 data = ExtResource("11_h05tq")
 facing = Vector2(-1, 0)
 frames = ExtResource("12_s557k")
+
+[node name="Vugnette" type="CanvasLayer" parent="." unique_id=2087125947]
+layer = -1
+
+[node name="Shade" type="ColorRect" parent="Vugnette" unique_id=1980432200]
+material = SubResource("ShaderMaterial_8ikbn")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
