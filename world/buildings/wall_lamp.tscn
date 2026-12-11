@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://ci2x2iuui85fa"]
+
+[ext_resource type="Material" uid="uid://jh5yv3oo3mkv" path="res://materials/mat_iron.tres" id="1_y7dwp"]
+[ext_resource type="Material" uid="uid://ddbxl40eby3b" path="res://materials/mat_lamp.tres" id="2_arpyv"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5r7e2"]
+material = ExtResource("1_y7dwp")
+size = Vector3(0.12, 0.2, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8ikbn"]
+material = ExtResource("1_y7dwp")
+size = Vector3(0.04, 0.04, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_m48xj"]
+material = ExtResource("2_arpyv")
+size = Vector3(0.18, 0.26, 0.18)
+
+[sub_resource type="BoxMesh" id="BoxMesh_74vv1"]
+material = ExtResource("1_y7dwp")
+size = Vector3(0.24, 0.04, 0.24)
+
+[node name="WallLamp" type="Node3D" unique_id=1670882607]
+
+[node name="Plate" type="MeshInstance3D" parent="." unique_id=1194969172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02)
+mesh = SubResource("BoxMesh_5r7e2")
+
+[node name="Arm" type="MeshInstance3D" parent="." unique_id=608828248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.16)
+mesh = SubResource("BoxMesh_8ikbn")
+
+[node name="Lantern" type="MeshInstance3D" parent="." unique_id=1666984136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17, 0.3)
+mesh = SubResource("BoxMesh_m48xj")
+
+[node name="Cap" type="MeshInstance3D" parent="." unique_id=65528194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02, 0.3)
+mesh = SubResource("BoxMesh_74vv1")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=754919249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17, 0.3)
+light_color = Color(1, 0.72156864, 0.41960785, 1)
+light_energy = 2.0
+omni_range = 3.5

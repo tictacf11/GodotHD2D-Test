@@ -49,3 +49,8 @@ mesh = SubResource("BoxMesh_xwtnr")
 [node name="Collider" type="CollisionShape3D" parent="." unique_id=1600763000]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CylinderShape3D_38qvx")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=1512576255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.73, 0)
+light_color = Color(1, 0.72156864, 0.41960785, 1)
+light_energy = 3.0
